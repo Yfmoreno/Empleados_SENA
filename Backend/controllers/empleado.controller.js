@@ -34,13 +34,13 @@
  //Actualizar empleado
  empleadoCtrl.editarEmpleado = async (req, res) =>  {
      const { id } = req.params; 
-     const emepleadoEdit = {  
+     const empleadoEdit = {  
          name: req.body.name,
          position: req.body.position,
          office: req.body.office,
          salary: req.body.salary
      };
-     await Empleado.findByIdAndUpdate(id, {$set: emepleadoEdit}, {new:  true}); 
+     await Empleado.findByIdAndUpdate(id, {$set: empleadoEdit}, {new:  true}); 
      res.json({status: 'Empleado Actualizado'});
  }
 
